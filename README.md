@@ -1,0 +1,90 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Hi, I'm Davide Punzo, scientific software developer" width="100%">
+</picture>
+
+<br>
+
+I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and have worked as a freelancer since 2018, from Montpellier, France. I build fast, interactive tools that let researchers, labs and companies explore complex scientific data, from radio astronomy cubes to medical and microscopy images.
+
+- 🔭 Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for HI data in [3D Slicer](https://www.slicer.org/)
+- 🧠 Core contributor to **[3D Slicer](https://slicer.readthedocs.io/en/latest/user_guide/about.html#groups-contributing-to-the-core-engineering-of-slicer-in-a-major-way)**
+- 🔬 Contributor to the web viewers **[OHIF](https://github.com/OHIF/Viewers)** and **[SLIM](https://github.com/MGHComputationalPathology/slim)** for the NCI Imaging Data Commons
+- ⚡ Into GPUs since my thesis on N-body codes for hybrid CPU-GPU clusters
+
+## 🪐 Featured projects
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/Punzo/SlicerAstroApp"><img src="assets/slicerastro.png" width="72" alt=""><br><b>SlicerAstroApp</b></a><br>
+      <sub>Standalone astronomy application built on 3D Slicer and SlicerAstro</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/Slicer/Slicer"><img src="assets/slicer.png" width="72" alt=""><br><b>3D Slicer</b></a><br>
+      <sub>Open-source platform for medical image computing and visualization</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/OHIF/Viewers"><img src="assets/ohif.png" width="72" alt=""><br><b>OHIF Viewers</b></a><br>
+      <sub>Zero-footprint web viewer for medical imaging</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/MGHComputationalPathology/slim"><img src="assets/slim.png" width="72" alt=""><br><b>SLIM</b></a><br>
+      <sub>Interoperable web viewer for slide microscopy</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.dnahive.com/imaging3d.html"><img src="assets/hive.png" width="72" alt=""><br><b>ImagineHive</b></a><br>
+      <sub>3D medical imaging platform (DNA-HIVE, Weill Cornell Medicine)</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://amuse.readthedocs.io/en/latest/reference/available-codes.html#higpus"><img src="assets/amuse.png" width="72" alt=""><br><b>HiGPUs</b></a><br>
+      <sub>Direct N-body code for GPU clusters, part of AMUSE</sub>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Toolbox
+
+<p>
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <br>
+  <img alt="OpenGL" src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white">
+  <img alt="WebGL" src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white">
+  <img alt="WebGPU" src="https://img.shields.io/badge/WebGPU-005A9C?style=for-the-badge&logo=webgpu&logoColor=white">
+  <img alt="VTK" src="https://img.shields.io/badge/VTK-1F78B4?style=for-the-badge">
+  <img alt="3D Slicer" src="https://img.shields.io/badge/3D_Slicer-2B5797?style=for-the-badge">
+  <br>
+  <img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
+  <img alt="OpenCL" src="https://img.shields.io/badge/OpenCL-ED1C24?style=for-the-badge">
+  <img alt="OpenMP, MPI, TBB" src="https://img.shields.io/badge/OpenMP_·_MPI_·_TBB-4B5D6B?style=for-the-badge">
+  <br>
+  <img alt="Qt" src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+</p>
+
+## 📚 Selected publications
+
+| Year | Paper |
+| :---: | --- |
+| 2023 | Gorman et al., *Interoperable slide microscopy viewer and annotation tool for imaging data science and computational pathology*, **Nature Communications** |
+| 2021 | Fedorov et al., *NCI Imaging Data Commons*, **Cancer Research** |
+| 2017 | Punzo et al., *SlicerAstro: a 3-D interactive visual analytics tool for HI data*, **Astronomy and Computing** |
+| 2015 | Punzo et al., *The role of 3-D interactive visualization in blind surveys of HI in galaxies*, **Astronomy and Computing** |
+
+## 🎮 Off the clock
+
+Ultrawide fixes for games I love ([Ori and the Will of the Wisps](https://github.com/Punzo/OriWotW-WidescreenFix), [Double Dragon Gaiden](https://github.com/Punzo/DoubleDragonGaiden-ROTD-WidescreenFix)) and [rules for narrative role-playing games](https://github.com/Punzo/Narrative-Role-Play-Games).
+
+## 📫 Find me
+
+<p>
+  <a href="https://www.davidepunzo.com/"><img alt="Website" src="https://img.shields.io/badge/davidepunzo.com-1F78B4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/davide-punzo-43a40b75/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</p>
