@@ -10,7 +10,7 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
 - 🔭 Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for HI data in [3D Slicer](https://www.slicer.org/)
 - 🧠 Core contributor to **[3D Slicer](https://slicer.readthedocs.io/en/latest/user_guide/about.html#groups-contributing-to-the-core-engineering-of-slicer-in-a-major-way)**
 - 🔬 Contributor to the web viewers **[OHIF](https://github.com/OHIF/Viewers)** and **[SLIM](https://github.com/MGHComputationalPathology/slim)** for the NCI Imaging Data Commons
-- ⚡ GPU and HPC since 2011, from N-body simulations (HiGPUs) to real-time 3D rendering
+- ⚡ GPU and HPC since 2011, from N-body simulations to real-time 3D rendering
 
 ## 🪐 Featured projects
 
