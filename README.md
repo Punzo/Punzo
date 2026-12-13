@@ -73,10 +73,10 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
 
 | Year | Paper |
 | :---: | --- |
-| 2023 | Gorman et al., *Interoperable slide microscopy viewer and annotation tool for imaging data science and computational pathology*, **Nature Communications** |
-| 2021 | Fedorov et al., *NCI Imaging Data Commons*, **Cancer Research** |
-| 2017 | Punzo et al., *SlicerAstro: a 3-D interactive visual analytics tool for HI data*, **Astronomy and Computing** |
-| 2015 | Punzo et al., *The role of 3-D interactive visualization in blind surveys of HI in galaxies*, **Astronomy and Computing** |
+| 2023 | Gorman et al., [*Interoperable slide microscopy viewer and annotation tool for imaging data science and computational pathology*](https://doi.org/10.1038/s41467-023-37224-2), **Nature Communications** |
+| 2021 | Fedorov et al., [*NCI Imaging Data Commons*](https://doi.org/10.1158/0008-5472.CAN-21-0950), **Cancer Research** |
+| 2017 | Punzo et al., [*SlicerAstro: a 3-D interactive visual analytics tool for HI data*](https://doi.org/10.1016/j.ascom.2017.03.004), **Astronomy and Computing** |
+| 2015 | Punzo et al., [*The role of 3-D interactive visualization in blind surveys of HI in galaxies*](https://doi.org/10.1016/j.ascom.2015.05.004), **Astronomy and Computing** |
 | 2014 | Punzo et al., [*The secular evolution of the Kuiper belt after a close stellar encounter*](https://ui.adsabs.harvard.edu/abs/2014MNRAS.444.2808P/abstract), **MNRAS** |
 
 ## 🎲 Off the clock
