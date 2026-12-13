@@ -78,9 +78,22 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
 | 2017 | Punzo et al., *SlicerAstro: a 3-D interactive visual analytics tool for HI data*, **Astronomy and Computing** |
 | 2015 | Punzo et al., *The role of 3-D interactive visualization in blind surveys of HI in galaxies*, **Astronomy and Computing** |
 
-## 🎮 Off the clock
+## 🎲 Off the clock
 
-Ultrawide fixes for games I love ([Ori and the Will of the Wisps](https://github.com/Punzo/OriWotW-WidescreenFix), [Double Dragon Gaiden](https://github.com/Punzo/DoubleDragonGaiden-ROTD-WidescreenFix)) and [rules for narrative role-playing games](https://github.com/Punzo/Narrative-Role-Play-Games).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐙 <a href="https://github.com/Punzo/Narrative-Role-Play-Games">Narrative role-playing rules</a></h3>
+      A light ruleset where <b>the story matters more than the rules</b>. I have used it to run campaigns for twenty years. It comes with a <a href="https://github.com/Punzo/Narrative-Role-Play-Games/blob/main/Rules_Lovecraft.md">Lovecraftian cosmic-horror adaptation</a> and bends to any setting, from fantasy to cyberpunk.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ Ultrawide fixes</h3>
+      Plugins that give games I love full 32:9 support, with no black bars:<br><br>
+      ✨ <a href="https://github.com/Punzo/OriWotW-WidescreenFix">Ori and the Will of the Wisps</a><br>
+      🐉 <a href="https://github.com/Punzo/DoubleDragonGaiden-ROTD-WidescreenFix">Double Dragon Gaiden: Rise of the Dragons</a>
+    </td>
+  </tr>
+</table>
 
 ## 📫 Find me
 
