@@ -88,7 +88,7 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
     </td>
     <td width="50%" valign="top">
       <h3>🖥️ Ultrawide fixes</h3>
-      Plugins that give games I love full 32:9 support, with no black bars:<br><br>
+      Plugins that give games I love full 32:9 support:<br><br>
       ✨ <a href="https://github.com/Punzo/OriWotW-WidescreenFix">Ori and the Will of the Wisps</a><br>
       🐉 <a href="https://github.com/Punzo/DoubleDragonGaiden-ROTD-WidescreenFix">Double Dragon Gaiden: Rise of the Dragons</a>
     </td>
