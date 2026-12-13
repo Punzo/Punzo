@@ -109,7 +109,7 @@
         <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#o1"/></animateMotion>
       </circle>
       <circle r="5" fill="#007f8b">
-        <animateMotion dur="7s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#o2"/></animateMotion>
+        <animateMotion dur="7.74s" repeatCount="indefinite"><mpath href="#o2"/></animateMotion>
       </circle>
     </g>
     <path d="M 1110 60 l 5 14 l 14 5 l -14 5 l -5 14 l -5 -14 l -14 -5 l 14 -5 z" fill="#1f78b4" style="animation:tw 3s ease-in-out infinite"/>
