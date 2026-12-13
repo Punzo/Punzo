@@ -5,7 +5,7 @@
 
 <br>
 
-I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and have worked as a freelancer since 2018, from Montpellier, France. I build fast, interactive tools that let researchers, labs and companies explore complex scientific data, from radio astronomy cubes to medical and microscopy images.
+I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and have worked as a freelancer since 2018. I build fast, interactive tools that let researchers, labs and companies explore complex scientific data, from radio astronomy cubes to medical and microscopy images.
 
 - 🔭 Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for HI data in [3D Slicer](https://www.slicer.org/)
 - 🧠 Core contributor to **[3D Slicer](https://slicer.readthedocs.io/en/latest/user_guide/about.html#groups-contributing-to-the-core-engineering-of-slicer-in-a-major-way)**
