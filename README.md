@@ -16,32 +16,28 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
 
 <table>
   <tr>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/Punzo/SlicerAstroApp"><img src="assets/slicerastro.png" width="72" alt=""><br><b>SlicerAstroApp</b></a><br>
-      <sub>Standalone astronomy application built on 3D Slicer and SlicerAstro</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/Slicer/Slicer"><img src="assets/slicer.png" width="72" alt=""><br><b>3D Slicer</b></a><br>
-      <sub>Open-source platform for medical image computing and visualization</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/OHIF/Viewers"><img src="assets/ohif.png" width="72" alt=""><br><b>OHIF Viewers</b></a><br>
-      <sub>Zero-footprint web viewer for medical imaging</sub>
-    </td>
+    <td width="64" align="center"><a href="https://github.com/Punzo/SlicerAstroApp"><img src="assets/slicerastro.png" width="48" alt=""></a></td>
+    <td><a href="https://github.com/Punzo/SlicerAstroApp"><b>SlicerAstroApp</b></a><br>Standalone astronomy application built on 3D Slicer and SlicerAstro</td>
   </tr>
   <tr>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/MGHComputationalPathology/slim"><img src="assets/slim.png" width="72" alt=""><br><b>SLIM</b></a><br>
-      <sub>Interoperable web viewer for slide microscopy</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://www.dnahive.com/imaging3d.html"><img src="assets/hive.png" width="72" alt=""><br><b>ImagineHive</b></a><br>
-      <sub>3D medical imaging platform (DNA-HIVE, Weill Cornell Medicine)</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://amuse.readthedocs.io/en/latest/reference/available-codes.html#higpus"><img src="assets/amuse.png" width="72" alt=""><br><b>HiGPUs</b></a><br>
-      <sub>Direct N-body code for GPU clusters, part of AMUSE</sub>
-    </td>
+    <td width="64" align="center"><a href="https://github.com/Slicer/Slicer"><img src="assets/slicer.png" width="48" alt=""></a></td>
+    <td><a href="https://github.com/Slicer/Slicer"><b>3D Slicer</b></a><br>Open-source platform for medical image computing and visualization</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><a href="https://github.com/OHIF/Viewers"><img src="assets/ohif.png" width="48" alt=""></a></td>
+    <td><a href="https://github.com/OHIF/Viewers"><b>OHIF Viewers</b></a><br>Zero-footprint web viewer for medical imaging</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><a href="https://github.com/MGHComputationalPathology/slim"><img src="assets/slim.png" width="48" alt=""></a></td>
+    <td><a href="https://github.com/MGHComputationalPathology/slim"><b>SLIM</b></a><br>Interoperable web viewer for slide microscopy</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><a href="https://www.dnahive.com/imaging3d.html"><img src="assets/hive.png" width="48" alt=""></a></td>
+    <td><a href="https://www.dnahive.com/imaging3d.html"><b>ImagineHive</b></a><br>3D medical imaging platform (DNA-HIVE, Weill Cornell Medicine)</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><a href="https://amuse.readthedocs.io/en/latest/reference/available-codes.html#higpus"><img src="assets/amuse.png" width="48" alt=""></a></td>
+    <td><a href="https://amuse.readthedocs.io/en/latest/reference/available-codes.html#higpus"><b>HiGPUs</b></a><br>Direct N-body code for GPU clusters, part of AMUSE</td>
   </tr>
 </table>
 
