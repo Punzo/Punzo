@@ -7,12 +7,12 @@
 
 I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and have worked as a freelancer since 2018. I build fast, interactive tools that let researchers, labs and companies explore complex scientific data, from radio astronomy cubes to medical and microscopy images.
 
-- 🔭 Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for HI data in [3D Slicer](https://www.slicer.org/)
-- 🧠 Core contributor to **[3D Slicer](https://slicer.readthedocs.io/en/latest/user_guide/about.html#groups-contributing-to-the-core-engineering-of-slicer-in-a-major-way)**
-- 🔬 Contributor to the web viewers **[OHIF](https://github.com/OHIF/Viewers)** and **[SLIM](https://github.com/MGHComputationalPathology/slim)** for the NCI Imaging Data Commons
-- ⚡ GPU and HPC since 2011, from N-body simulations to real-time 3D rendering
+- <img src="assets/icons/telescope.svg" width="28" height="28" align="absmiddle" alt=""> Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for HI data in [3D Slicer](https://www.slicer.org/)
+- <img src="assets/icons/brain.svg" width="28" height="28" align="absmiddle" alt=""> Core contributor to **[3D Slicer](https://slicer.readthedocs.io/en/latest/user_guide/about.html#groups-contributing-to-the-core-engineering-of-slicer-in-a-major-way)**
+- <img src="assets/icons/microscope.svg" width="28" height="28" align="absmiddle" alt=""> Contributor to the web viewers **[OHIF](https://github.com/OHIF/Viewers)** and **[SLIM](https://github.com/MGHComputationalPathology/slim)** for the NCI Imaging Data Commons
+- <img src="assets/icons/zap.svg" width="28" height="28" align="absmiddle" alt=""> GPU and HPC since 2011, from N-body simulations to real-time 3D rendering
 
-## 🪐 Featured projects
+## <img src="assets/icons/planet.svg" width="32" height="32" align="absmiddle" alt=""> Featured projects
 
 <table>
   <tr>
@@ -45,7 +45,7 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
   </tr>
 </table>
 
-## 🛠️ Toolbox
+## <img src="assets/icons/toolbox.svg" width="32" height="32" align="absmiddle" alt=""> Toolbox
 
 <p>
   <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
@@ -69,7 +69,7 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
 </p>
 
-## 📚 Selected publications
+## <img src="assets/icons/books.svg" width="32" height="32" align="absmiddle" alt=""> Selected publications
 
 | Year | Paper |
 | :---: | --- |
@@ -79,24 +79,23 @@ I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and 
 | 2015 | Punzo et al., [*The role of 3-D interactive visualization in blind surveys of HI in galaxies*](https://doi.org/10.1016/j.ascom.2015.05.004), **Astronomy and Computing** |
 | 2014 | Punzo et al., [*The secular evolution of the Kuiper belt after a close stellar encounter*](https://ui.adsabs.harvard.edu/abs/2014MNRAS.444.2808P/abstract), **MNRAS** |
 
-## 🎲 Off the clock
+## <img src="assets/icons/cthulhu.svg" width="32" height="32" align="absmiddle" alt=""> Off the clock
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐙 <a href="https://github.com/Punzo/Narrative-Role-Play-Games">Narrative role-playing rules</a></h3>
-      A light ruleset where <b>the story matters more than the rules</b>. I have used it to run campaigns for twenty years. It comes with a <a href="https://github.com/Punzo/Narrative-Role-Play-Games/blob/main/Rules_Lovecraft.md">Lovecraftian cosmic-horror adaptation</a> and bends to any setting, from fantasy to cyberpunk.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ Ultrawide fixes</h3>
-      Plugins that give games I love full 32:9 support:<br><br>
-      ✨ <a href="https://github.com/Punzo/OriWotW-WidescreenFix">Ori and the Will of the Wisps</a><br>
-      🐉 <a href="https://github.com/Punzo/DoubleDragonGaiden-ROTD-WidescreenFix">Double Dragon Gaiden: Rise of the Dragons</a>
-    </td>
-  </tr>
-</table>
+<img src="assets/cthulhu.svg" align="right" width="168" alt="Pixel-art Cthulhu, swaying its tentacles">
 
-## 📫 Find me
+### <img src="assets/icons/die.svg" width="28" height="28" align="absmiddle" alt=""> [Narrative role-playing rules](https://github.com/Punzo/Narrative-Role-Play-Games)
+
+A light ruleset where **the story matters more than the rules**. I have used it to run campaigns for twenty years. It comes with a [Lovecraftian cosmic-horror adaptation](https://github.com/Punzo/Narrative-Role-Play-Games/blob/main/Rules_Lovecraft.md) and bends to any setting, from fantasy to cyberpunk.
+
+### <img src="assets/icons/monitor.svg" width="28" height="28" align="absmiddle" alt=""> Ultrawide fixes
+
+Plugins that give games I love full 32:9 support:<br>
+<img src="assets/icons/sparkle.svg" width="24" height="24" align="absmiddle" alt=""> [Ori and the Will of the Wisps](https://github.com/Punzo/OriWotW-WidescreenFix)<br>
+<img src="assets/icons/dragon.svg" width="24" height="24" align="absmiddle" alt=""> [Double Dragon Gaiden: Rise of the Dragons](https://github.com/Punzo/DoubleDragonGaiden-ROTD-WidescreenFix)
+
+<br clear="right">
+
+## <img src="assets/icons/mail.svg" width="32" height="32" align="absmiddle" alt=""> Find me
 
 <p>
   <a href="https://www.davidepunzo.com/"><img alt="Website" src="https://img.shields.io/badge/davidepunzo.com-1F78B4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
