@@ -94,6 +94,6 @@ Plugins that give games I love full 32:9 support:<br>
 ## <img src="assets/line-icons/mail.svg" width="24" height="24" align="absmiddle" alt=""> Find me
 
 <p>
-  <a href="https://www.davidepunzo.com/"><img alt="Website" src="https://img.shields.io/badge/davidepunzo.com-1F78B4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.davidepunzo.com/"><img alt="Website" src="https://img.shields.io/badge/davidepunzo.com-1F78B4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyAgICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciICB3aWR0aD0iMjQiICBoZWlnaHQ9IjI0IiAgdmlld0JveD0iMCAwIDI0IDI0IiAgZmlsbD0ibm9uZSIgIHN0cm9rZT0iI2ZmZmZmZiIgIHN0cm9rZS13aWR0aD0iMiIgIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgIHN0cm9rZS1saW5lam9pbj0icm91bmQiPiAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIC8+ICA8cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIgLz4gIDxwYXRoIGQ9Ik0yIDEyaDIwIiAvPjwvc3ZnPg=="></a>
   <a href="https://www.linkedin.com/in/davide-punzo-43a40b75/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
