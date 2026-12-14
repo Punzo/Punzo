@@ -7,7 +7,7 @@
 
 I trained as an astronomer (PhD, Kapteyn Astronomical Institute, Groningen) and have worked as a freelancer since 2018. I build fast, interactive tools that let researchers, labs and companies explore complex scientific data, from radio astronomy cubes to medical and microscopy images.
 
-- <img src="assets/icons/telescope.svg" width="28" height="28" align="absmiddle" alt=""> Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for HI data in [3D Slicer](https://www.slicer.org/)
+- <img src="assets/icons/telescope.svg" width="28" height="28" align="absmiddle" alt=""> Creator and maintainer of **[SlicerAstro](https://github.com/Punzo/SlicerAstro)**, 3D interactive visual analytics for astronomical data in [3D Slicer](https://www.slicer.org/)
 - <img src="assets/icons/slices.svg" width="28" height="28" align="absmiddle" alt=""> Core contributor to **[3D Slicer](https://slicer.readthedocs.io/en/latest/user_guide/about.html#groups-contributing-to-the-core-engineering-of-slicer-in-a-major-way)**
 - <img src="assets/icons/microscope.svg" width="28" height="28" align="absmiddle" alt=""> Contributor to the web viewers **[OHIF](https://github.com/OHIF/Viewers)** and **[SLIM](https://github.com/MGHComputationalPathology/slim)** for the NCI Imaging Data Commons
 - <img src="assets/icons/zap.svg" width="28" height="28" align="absmiddle" alt=""> GPU and HPC since 2011, from N-body simulations to real-time 3D rendering
